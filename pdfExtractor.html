@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <!-- Latest compiled and minified CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!--<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>-->
+  </head>
+  <body>
+
+    <div class="container">
+        <h1 class="p-2"> Data Extractor </h1>
+        <div  class="container">
+            <input class="form-control w-50 d-inline" type="file" name="pdfFile" accept=".pdf" required>
+        </div>
+
+        <form id="extractForm">
+            <!--<div class="mb-3 mt-3">
+                <label class="form-label" for="extractPrompt">
+                    Instructions d'extraction personnalisées
+                </label>
+                <textarea class="form-control" id="extractPrompt" rows="3"></textarea>
+                
+            </div>-->
+            <div class="mb-3">
+                <label for="structedOutput" class="form-label">Json Schema</label>
+                <textarea class="form-control" id="structedOutput" rows="25"></textarea>
+            </div>
+        </form>
+
+
+
+        <button class="btn btn-secondary d-inline m-2" id="extractData">Extraire les données</button>
+          
+        <div id="spinner" class="spinner-border text-secondary" role="status" hidden="true">
+            <span class="visually-hidden">Loading...</span>
+        </div>
+    </div>
+
+    <div class="container rounded text-bg-secondary mt-3">
+        <div class="text-white p-2" id="analyse"></div>
+    </div>
+
+
+    <div class="w-100 position-absolute top-0 d-flex" style="justify-content: flex-end;">
+        <a target="_blank" href="options.html" class="btn btn-secondary mt-3 me-3" >Configurations</a>
+    </div>
+
+    <script src="pdfExtractor.js" type="module"></script>
+
+  </body>
+</html>
